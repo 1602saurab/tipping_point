@@ -1,0 +1,8 @@
+GEMINI_API_KEY=""
+
+# TIPPING_POINT = 6        # after 6 messages
+# RECENT_MESSAGES = 2
+
+TIPPING_POINT = 3
+RECENT_MESSAGES = 1
+
